@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Surat Kejutan Anjing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <h1 class="title">Surat Spesial</h1>
+    <p class="subtitle">Klik surat ini kalau berani 😈</p>
+
+    <button id="btn-surat" class="envelope-button">
+      <span class="envelope-flap"></span>
+      <span class="envelope-body"></span>
+      <span class="envelope-text">BUKA SURAT</span>
+    </button>
+  </div>
+
+  <!-- OVERLAY -->
+  <div id="popup-dog" class="overlay hidden">
+    <div class="overlay-bg"></div>
+
+    <!-- Teaser dulu -->
+    <div id="teaser-card" class="teaser-card">
+      <div class="teaser-img-wrap" id="teaser-click">
+        <img src="https://plcl.me/images/aiumU.png" alt="teaser" class="teaser-img" />
+      </div>
+      <p class="teaser-text">Kamu penasaran ya? <br />Klik aku ya! 😏</p>
+    </div>
+
+    <!-- Lapisan kembang api (muncul setelah teaser diklik) -->
+    <div class="fireworks-layer hidden" id="fireworks-layer">
+      <div class="firework f1"></div>
+      <div class="firework f2"></div>
+      <div class="firework f3"></div>
+      <div class="firework f4"></div>
+    </div>
+
+    <!-- Kartu anjing -->
+    <div class="dog-card hidden" id="dog-card">
+      <div class="dog-img-wrap">
+        <img src="https://plcl.me/images/JQnDf.png" class="dog-img" alt="dog surprise" />
+        <button id="nose-btn" class="nose-hotspot" aria-label="Klik hidung"></button>
+      </div>
+
+      <div id="dog-text" class="dog-text"></div>
+
+      <button id="close-popup" class="close-btn">Tutup</button>
+    </div>
+  </div>
+
+  <audio id="bg-music" src="last-christmas-ariana.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
